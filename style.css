@@ -1,0 +1,181 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+}
+
+#header{
+    background-color: #1B4A80;
+    color:white;
+    text-align: center;
+    padding:10px;
+    border-radius: 10px;
+    
+}
+
+
+#header .nav-bar ul li{
+    display:inline-block;
+
+}
+#header .nav-bar a{
+    text-decoration: none;
+    color:white;
+    display:inline-block;
+    margin:0 10px;
+    background-color: #37578c;
+    padding:8px 14px;
+    border-radius: 10px;
+}
+/* about me */
+#aboutMe{
+    background-color: #e9e8e8;
+    padding:10px 25px;
+    margin:10px 0;
+    border-radius: 10px;
+}
+#aboutMe h2{
+    color:#1B4A80;
+}
+
+#aboutMe p{
+    color: #908689;
+    
+}
+
+#aboutMe .about a{
+    text-decoration: none;
+    background-color: #1B4A80;
+    padding:10px 16px;
+    color:white;
+    border-radius: 20px;
+}
+
+#aboutMe img{
+    width:20%;
+    float:left;
+    border-radius: 50%;
+}
+#aboutMe .about{
+    width:70%;
+    float:right;
+    
+}
+/* myskills */
+#mySkills{
+    background-color: #e9e8e8;
+    border-radius: 10px;
+    padding:10px 25px;
+}
+#mySkills h2{
+    color:#1B4A80;
+}
+
+#mySkills .skill-cards .skill .inner{
+    background-color: #dfdfdf;
+    /* border:2px solid black; */
+    height:115px;
+    border-radius: 8px;
+     color: #1B4A80;
+     padding:10px 0;
+
+    
+}
+
+#mySkills .skill-cards .skill{
+    width:25%;
+    float:left;
+    padding:10px;
+    text-align: center;
+    
+}
+
+/* Experiance */
+
+
+#experiance {
+    background-color: #e9e8e8;
+    
+    padding:10px 25px;
+    border-radius: 10px;
+    margin:10px 0;
+}
+
+#experiance h2{
+    padding-bottom: 20px;
+    color:#1B4A80
+}
+#experiance .job{
+    padding-bottom: 20px;
+    color:#938689;
+    
+    
+}
+#experiance .job .des{
+    color:#1B4A80
+}
+
+#experiance .job img{
+    width:70px;
+    float:left;
+    margin-right: 20px;
+}
+
+#experiance .job .job-info{
+    width:60%;
+    float:left;
+    text-align: center;
+}
+#experiance .job span{
+    display:block;
+    margin-bottom: 10px;
+}
+
+/* contact */
+
+#contact{
+    background-color: #1B4A80;
+    
+    padding:10px 25px;
+    border-radius: 10px;
+    margin:10px 0;
+}
+#contact h2,#contact p{
+    color:white;
+}
+
+#contact .contact-info a{
+    display:inline-block;
+    text-decoration: none;
+    color:white;
+    background-color: #37578c;
+    padding:12px 10px;
+    border-radius: 10px;
+    margin:0 8px;
+    
+}
+
+/* footer */
+
+#footer{
+    background-color: #071A35;
+    
+    padding:20px 30px;
+    border-radius: 10px;
+    margin:10px 0;
+    text-align: center;
+
+}
+#footer .copyright-symbol,#footer .copyright-text{
+    color:white;
+}
+#footer .copyright-text .copyright{
+    color:#7BC8FF
+}
+.clear-fix{
+    clear:both;
+}
